@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Rushil%20Patel&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Backend%20Developer%20%7C%20ML%2FData%20Science%20Enthusiast" width="100%" />
@@ -6,7 +7,7 @@
 
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/MERN-61DAFB?style=flat&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Machine%20Learning-102230?style=flat&logo=scikitlearn&logoColor=F7931E" />
   <img src="https://img.shields.io/badge/DSA-3776AB?style=flat&logo=leetcode&logoColor=white" />
 </p>
@@ -14,7 +15,7 @@
 <p>
   <img src="https://img.shields.io/badge/GSSoC%202026-Contributor-7C3AED?style=flat-square&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/Hacktoberfest%202026-Participant-F97316?style=flat-square" />
-  <img src="https://img.shields.io/badge/Building-DevFixer-302B63?style=flat-square" />
+  <img src="https://img.shields.io/badge/Building-ML%20Projects-302B63?style=flat-square" />
 </p>
 
 <p>
@@ -43,8 +44,8 @@
 ```text
 name         = "Rushil Patel"
 location     = "India 🇮🇳"
-currentBuild = "DevFixer — solving real developer problems"
-focus        = "Java, Spring Boot, DSA, MERN Stack, Cloud (Azure)"
+currentBuild = "Machine Learning & Backend Projects"
+focus        = "Python, Machine Learning, Java, DSA, System Design"
 goal         = "Become a strong Backend Engineer & Open Source Contributor"
 ```
 
@@ -80,13 +81,13 @@ goal         = "Become a strong Backend Engineer & Open Source Contributor"
 ### ⚙️ Backend & Database
 
 <p>
-  <img src="https://skillicons.dev/icons?i=spring,mysql,nodejs,express" />
+  <img src="https://skillicons.dev/icons?i=spring,mysql,nodejs,express,fastapi,postgres" />
 </p>
 
 ### ☁️ Tools & Platforms
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,azure" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,azure,vercel" />
 </p>
 
 ---
@@ -97,35 +98,49 @@ goal         = "Become a strong Backend Engineer & Open Source Contributor"
 <tr>
 <td width="50%" valign="top">
 
-<h3>🛠️ DevFixer</h3>
+<h3>✈️ Factory Guardian</h3>
 
-<p><em>A developer-focused platform for diagnosing and fixing common coding issues.</em></p>
+<p><em>An ML-powered predictive maintenance system estimating Remaining Useful Life (RUL) of aircraft turbofan engines using NASA C-MAPSS FD001.</em></p>
 
-- ⚡ Rapid fix suggestions
-- 🎯 Developer-friendly interface
-- 📈 Focus on maintainable architecture
+- 📊 NASA C-MAPSS FD001 dataset
+- 🤖 Gradient Boosting Regression
+- 🎯 Test R² score of 0.838
+- ⚡ FastAPI backend with React dashboard
+- 📈 Predictive maintenance analytics
 
 <p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+</p>
+
+<p>
+  <a href="https://github.com/RUSHILPATEL33/Factory-Guardian">GitHub</a> ·
+  <a href="https://factory-guardian-frontend.vercel.app/">Live Demo</a>
 </p>
 
 </td>
 <td width="50%" valign="top">
 
-<h3>🏠 California House Price Prediction</h3>
+<h3>🧠 Mental Health Score</h3>
 
-<p><em>A regression model predicting housing prices using income, location, and engineered features.</em></p>
+<p><em>An ML-powered application predicting student mental health scores using academic, lifestyle, and social factors.</em></p>
 
-- 📊 Exploratory data analysis and feature engineering
-- 🌲 XGBoost tuned using GridSearchCV
-- 📈 R² score of 0.817 on held-out test data
+- 📊 Data preprocessing and feature analysis
+- 🤖 Machine Learning prediction model
+- ⚡ FastAPI backend
+- 🌐 Deployed application on Vercel
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/XGBoost-0E7C61?style=flat-square" />
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+</p>
+
+<p>
+  <a href="https://github.com/RUSHILPATEL33/Mental_Health_Score">GitHub</a> ·
+  <a href="https://mental-health-score-henna.vercel.app/">Live Demo</a>
 </p>
 
 </td>
@@ -134,18 +149,19 @@ goal         = "Become a strong Backend Engineer & Open Source Contributor"
 <tr>
 <td width="50%" valign="top">
 
-<h3>🚢 Titanic Survival Prediction</h3>
+<h3>📧 Spam Detection using NLP</h3>
 
-<p><em>A classification project predicting passenger survival through exploratory analysis and model comparison.</em></p>
+<p><em>A Natural Language Processing project that classifies messages as spam or legitimate using text preprocessing and machine learning.</em></p>
 
-- 🔍 Exploratory data analysis
-- 🤖 Six algorithms compared using cross-validation
-- 🎯 79.3% accuracy with tuned Logistic Regression
+- 📝 Text preprocessing and cleaning
+- 🔤 Text vectorization
+- 🤖 Spam classification model
+- 📊 Model evaluation
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/NLP-102230?style=flat-square" />
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
 </p>
 
 </td>
@@ -153,11 +169,12 @@ goal         = "Become a strong Backend Engineer & Open Source Contributor"
 
 <h3>🔧 Mini-Git</h3>
 
-<p><em>A simplified version-control system built from scratch in Java.</em></p>
+<p><em>A simplified version-control system built from scratch in Java, implementing fundamental Git concepts.</em></p>
 
 - 📂 Repository initialization
 - 📝 Blob object creation
 - 🔐 SHA-1 hashing implementation
+- ⚙️ File system-based object storage
 
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
@@ -175,10 +192,11 @@ goal         = "Become a strong Backend Engineer & Open Source Contributor"
 
 | Area | Topics | Status |
 |------|--------|--------|
-| 📊 Machine Learning | Classification, Regression, Ensemble Methods | 🔄 In Progress |
+| 📊 Machine Learning | Classification, Regression, Ensemble Methods, Model Pipelines | 🔄 In Progress |
+| 🧠 Deep Learning | Neural Networks and Fundamentals | 📖 Exploring |
 | 📈 Statistics | Probability, Distributions, Hypothesis Testing | 🔄 In Progress |
-| 🧠 DSA | Arrays, Recursion, Trees, Graphs, Dynamic Programming | 🔄 In Progress |
-| ⚙️ Backend | REST APIs, Node.js, Express, Spring Boot | 🔄 In Progress |
+| 🧩 DSA | Arrays, Recursion, Trees, Graphs, Dynamic Programming | 🔄 In Progress |
+| ⚙️ Backend | REST APIs, Backend Architecture | 🔄 In Progress |
 | 🏗️ System Design | Scalability, Caching, Load Balancing | 📖 Exploring |
 | 🌐 Open Source | GSSoC 2026, Hacktoberfest 2026 | 🔄 Active |
 
